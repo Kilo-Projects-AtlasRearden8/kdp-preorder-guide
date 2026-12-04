@@ -1,0 +1,11 @@
+{
+  "name": "kdp-preorder-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual and printable checklist for indie authors running their first Amazon KDP preorder",
+  "private": true,
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  }
+}
